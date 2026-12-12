@@ -130,6 +130,21 @@ export default function ContactPage() {
                   <span>Monday – Saturday: 9:00 AM – 7:00 PM IST (UTC+5:30)</span>
                 </div>
               </div>
+
+              <div className="flex items-start gap-3">
+                <Globe2 className="w-5 h-5 text-brand-orange shrink-0 mt-0.5" />
+                <div>
+                  <strong className="text-white block mb-0.5">Official Facebook Page:</strong>
+                  <a
+                    href="https://www.facebook.com/hastina.scooter.parts/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-blue-200 hover:text-white underline font-semibold"
+                  >
+                    facebook.com/hastina.scooter.parts
+                  </a>
+                </div>
+              </div>
             </div>
 
             <div className="pt-4 border-t border-white/10 text-[11px] text-slate-400 flex items-center gap-2">

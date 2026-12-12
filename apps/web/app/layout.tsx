@@ -148,6 +148,7 @@ export default function RootLayout({
           availableLanguage: ['English', 'Hindi', 'Arabic']
         },
         sameAs: [
+          'https://www.facebook.com/hastina.scooter.parts/',
           'https://misbahitech.in/'
         ]
       },

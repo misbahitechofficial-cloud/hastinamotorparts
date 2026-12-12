@@ -1291,6 +1291,14 @@ export default function HomePage() {
                 <span>Open in Google Maps</span>
                 <ArrowRight className="w-4 h-4" />
               </a>
+              <a
+                href="https://www.facebook.com/hastina.scooter.parts/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 bg-[#1877F2] hover:bg-[#1462c4] text-white font-bold text-xs sm:text-sm px-4 py-3 rounded-xl shadow-sm transition-all cursor-pointer"
+              >
+                <span>Facebook</span>
+              </a>
             </div>
           </div>
         </div>

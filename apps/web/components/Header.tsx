@@ -79,9 +79,22 @@ export default function Header({ onOpenDrawer }: HeaderProps) {
           <div className="flex items-center gap-3">
             <span className="text-blue-200 text-[11px]">Follow Us:</span>
             <div className="flex items-center gap-3 text-blue-100 font-bold text-xs">
-              <a href="#" className="hover:text-brand-orange transition-colors">in</a>
-              <a href="#" className="hover:text-brand-orange transition-colors">◎</a>
-              <a href="#" className="hover:text-brand-orange transition-colors">▶</a>
+              <a
+                href="https://www.facebook.com/hastina.scooter.parts/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+                title="Follow us on Facebook"
+                className="inline-flex items-center gap-1 hover:text-brand-orange transition-colors"
+              >
+                <svg viewBox="0 0 24 24" className="w-3.5 h-3.5 fill-current" aria-hidden="true">
+                  <path d="M22.675 0h-21.35C.595 0 0 .593 0 1.326v21.348C0 23.407.595 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.73 0 1.323-.593 1.323-1.326V1.326C24 .593 23.405 0 22.675 0z" />
+                </svg>
+                <span className="hidden sm:inline text-[11px] font-semibold">Facebook</span>
+              </a>
+              <a href="#" className="hover:text-brand-orange transition-colors" aria-label="LinkedIn">in</a>
+              <a href="#" className="hover:text-brand-orange transition-colors" aria-label="Instagram">◎</a>
+              <a href="#" className="hover:text-brand-orange transition-colors" aria-label="YouTube">▶</a>
             </div>
           </div>
         </div>
