@@ -286,7 +286,7 @@ export default function HomePage() {
 
       {/* Toast Notification */}
       {toastMsg && (
-        <div className="fixed bottom-5 right-5 z-50 bg-[#226AB3] text-white text-xs sm:text-sm font-semibold px-4 py-3 rounded-xl shadow-2xl border border-white/20 flex items-center gap-2 animate-in fade-in slide-in-from-bottom-2">
+        <div className="fixed bottom-20 right-5 z-50 bg-[#226AB3] text-white text-xs sm:text-sm font-semibold px-4 py-3 rounded-xl shadow-2xl border border-white/20 flex items-center gap-2 animate-in fade-in slide-in-from-bottom-2">
           <CheckCircle2 className="w-4 h-4 text-[#f36b21]" />
           <span>{toastMsg}</span>
         </div>
@@ -1225,7 +1225,79 @@ export default function HomePage() {
       </section>
 
       {/* =========================================================================
-          8. CTA BANNER ("LOOKING FOR AUTOMOTIVE SPARE PARTS IN BULK?")
+          8. LOCATION MAP & DIRECT WHATSAPP EXPORT DESK
+      ========================================================================= */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12 sm:pb-16">
+        <div className="bg-white rounded-3xl border border-slate-200/90 shadow-sm overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+          {/* Left: Interactive Google Map */}
+          <div className="lg:col-span-7 min-h-[280px] sm:min-h-[340px] bg-slate-100 relative">
+            <iframe
+              title="Hastina Motor Parts — Alisons General Trading LLP Headquarters"
+              src="https://maps.google.com/maps?q=Living+Style+Mall,+Jasola,+New+Delhi+110025&t=&z=16&ie=UTF8&iwloc=&output=embed"
+              width="100%"
+              height="100%"
+              style={{ border: 0, minHeight: '300px' }}
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+          </div>
+
+          {/* Right: Location Info & Direct WhatsApp */}
+          <div className="lg:col-span-5 p-6 sm:p-8 lg:p-10 flex flex-col justify-center space-y-5 bg-[#f7fafd]">
+            <div>
+              <div className="text-[11px] font-black tracking-[3px] uppercase text-[#f36b21] mb-1">
+                VISIT OR CHAT DIRECTLY
+              </div>
+              <h2 className="text-xl sm:text-2xl font-black text-[#226AB3] tracking-tight">
+                Our Location &amp; Export Desk
+              </h2>
+              <p className="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
+                Unit No. 43, Ground Floor, Living Style Mall, Jasola, New Delhi – 110025, India
+              </p>
+            </div>
+
+            <div className="space-y-2.5 text-xs text-slate-700">
+              <div className="flex items-center gap-2 font-semibold">
+                <span className="text-[#f36b21]">☏</span>
+                <a href="tel:+919717829768" className="hover:text-[#226AB3] transition-colors">
+                  +91 97178 29768
+                </a>
+              </div>
+              <div className="flex items-center gap-2 font-semibold">
+                <span className="text-[#f36b21]">✉</span>
+                <a href="mailto:contect@hastinamotorparts.in" className="hover:text-[#226AB3] transition-colors">
+                  contect@hastinamotorparts.in
+                </a>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-3 pt-1">
+              <a
+                href="https://wa.me/919717829768?text=Hello%20Hastina%20Motor%20Parts%20(Alisons%20General%20Trading%20LLP)%2C%20I%20would%20like%20to%20inquire%20about%20automotive%20spare%20parts."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#1ebe5d] text-white font-bold text-xs sm:text-sm px-5 py-3 rounded-xl shadow-md transition-all cursor-pointer"
+              >
+                <MessageCircle className="w-4 h-4" />
+                <span>WhatsApp Now</span>
+              </a>
+              <a
+                href="https://maps.app.goo.gl/FfsYSQ6GjhPA49ZG9"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 bg-[#226AB3] hover:bg-[#19528D] text-white font-bold text-xs sm:text-sm px-5 py-3 rounded-xl shadow-sm transition-all cursor-pointer"
+              >
+                <span>Open in Google Maps</span>
+                <ArrowRight className="w-4 h-4" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* =========================================================================
+          9. CTA BANNER ("LOOKING FOR AUTOMOTIVE SPARE PARTS IN BULK?")
       ========================================================================= */}
       <section className="bg-gradient-to-r from-[#f36b21] to-[#f58a26] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-7 sm:py-9">

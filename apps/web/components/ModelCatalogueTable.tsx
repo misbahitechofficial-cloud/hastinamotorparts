@@ -265,7 +265,7 @@ export default function ModelCatalogueTable({
     <div id="catalogue-table" className="space-y-6">
       {/* Toast Alert */}
       {toastMsg && (
-        <div className="fixed bottom-6 right-6 z-50 bg-[#226AB3] text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-xl shadow-2xl border border-white/20 animate-in fade-in slide-in-from-bottom-2 flex items-center gap-2">
+        <div className="fixed bottom-20 right-6 z-50 bg-[#226AB3] text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-xl shadow-2xl border border-white/20 animate-in fade-in slide-in-from-bottom-2 flex items-center gap-2">
           <span className="w-2 h-2 rounded-full bg-[#f36b21]" />
           <span>{toastMsg}</span>
         </div>

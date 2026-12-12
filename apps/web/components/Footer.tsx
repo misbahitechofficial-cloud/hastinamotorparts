@@ -146,13 +146,21 @@ export default function Footer() {
                 </a>
               </p>
               <p>⌖ &nbsp;Unit No. 43, Jasola, New Delhi, India</p>
-              <div className="pt-2">
+              <div className="flex flex-wrap items-center gap-3 pt-2">
                 <Link
                   href="/contact"
                   className="inline-flex items-center justify-center bg-[#f36b21] hover:bg-[#db5b12] text-white font-bold text-xs px-3.5 py-2 rounded-lg transition-all shadow-xs"
                 >
                   Business Enquiry
                 </Link>
+                <a
+                  href="https://wa.me/919717829768?text=Hello%20Hastina%20Motor%20Parts%2C%20I%20would%20like%20to%20inquire%20about%20spare%20parts."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center bg-[#25D366] hover:bg-[#1ebe5d] text-white font-bold text-xs px-3.5 py-2 rounded-lg transition-all shadow-xs"
+                >
+                  WhatsApp
+                </a>
               </div>
             </div>
           </div>

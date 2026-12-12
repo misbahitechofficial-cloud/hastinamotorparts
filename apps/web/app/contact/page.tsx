@@ -273,15 +273,40 @@ export default function ContactPage() {
               Conveniently located in South Delhi’s prime commercial hub with rapid access to dry ports and the international airport.
             </p>
           </div>
-          <a
-            href="https://maps.google.com/?q=Living+Style+Mall+Jasola+New+Delhi"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 text-xs font-bold text-white bg-navy-900 hover:bg-brand-orange px-4 py-2.5 rounded-xl transition-all shadow-xs shrink-0"
-          >
-            <Navigation className="w-3.5 h-3.5" />
-            <span>Open in Google Maps</span>
-          </a>
+          <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+            <a
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 text-xs font-bold text-white bg-[#25D366] hover:bg-[#1ebe5d] px-4 py-2.5 rounded-xl transition-all shadow-xs shrink-0"
+            >
+              <MessageCircle className="w-3.5 h-3.5" />
+              <span>Chat on WhatsApp</span>
+            </a>
+            <a
+              href="https://maps.app.goo.gl/FfsYSQ6GjhPA49ZG9"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 text-xs font-bold text-white bg-navy-900 hover:bg-brand-orange px-4 py-2.5 rounded-xl transition-all shadow-xs shrink-0"
+            >
+              <Navigation className="w-3.5 h-3.5" />
+              <span>Open in Google Maps</span>
+            </a>
+          </div>
+        </div>
+
+        {/* Embedded Interactive Google Map */}
+        <div className="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-100 h-[340px] sm:h-[400px] w-full">
+          <iframe
+            title="Hastina Motor Parts — Alisons General Trading LLP Location Map"
+            src="https://maps.google.com/maps?q=Living+Style+Mall,+Jasola,+New+Delhi+110025&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            width="100%"
+            height="100%"
+            style={{ border: 0 }}
+            allowFullScreen
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+          />
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-2">

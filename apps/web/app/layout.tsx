@@ -3,6 +3,7 @@ import './globals.css';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import VehicleSelectorModal from '@/components/VehicleSelectorModal';
+import WhatsAppFloatingButton from '@/components/WhatsAppFloatingButton';
 import { EnquiryProvider } from '@/lib/enquiryContext';
 import { VehicleProvider } from '@/lib/vehicleContext';
 
@@ -183,6 +184,7 @@ export default function RootLayout({
             <main className="flex-1 w-full">{children}</main>
             <Footer />
             <VehicleSelectorModal />
+            <WhatsAppFloatingButton />
           </VehicleProvider>
         </EnquiryProvider>
       </body>
