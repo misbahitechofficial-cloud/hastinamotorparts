@@ -968,96 +968,147 @@ export default function HomePage() {
             </p>
           </div>
 
-          {/* Catalogue Brands Grid (5 Verified Brands with Real Parts Data) */}
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4 max-w-6xl mx-auto">
+          {/* Catalogue & Sourcing Brands Grid (8 Original Brand Logos) */}
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3.5 sm:gap-4 max-w-6xl mx-auto">
 
             {/* 1. Suzuki */}
             <Link
               href="/brands?brand=suzuki#catalogue"
-              className="group bg-white rounded-2xl border border-[#e1e6ed] p-4 text-center shadow-xs hover:shadow-md hover:border-[#0a3e91] hover:-translate-y-0.5 transition-all flex flex-col items-center justify-center gap-2 min-h-[96px]"
+              className="group bg-white rounded-2xl border border-[#e1e6ed] p-4 sm:p-5 text-center shadow-xs hover:shadow-md hover:border-[#226AB3] hover:-translate-y-0.5 transition-all flex flex-col items-center justify-between gap-2.5 min-h-[120px]"
             >
-              <div className="flex items-center gap-2">
-                <svg viewBox="0 0 100 80" className="h-6 w-auto shrink-0" fill="none">
-                  <path d="M22 6 L88 6 L70 30 L36 30 L24 46 L78 46 L60 70 L10 70 L28 46 L27 46 L40 30 Z" fill="#E60012" />
-                </svg>
-                <span className="text-lg font-black tracking-wider text-[#002E6D] group-hover:text-[#E60012] transition-colors">
-                  SUZUKI
-                </span>
+              <div className="h-12 w-full flex items-center justify-center">
+                <img
+                  src="/images/brands/suzuki.png"
+                  alt="Suzuki"
+                  className="max-h-9 max-w-[140px] w-auto object-contain group-hover:scale-105 transition-transform duration-300"
+                />
               </div>
-              <div className="text-[10px] font-semibold text-slate-500 bg-slate-100 group-hover:bg-[#002E6D]/10 group-hover:text-[#002E6D] px-2.5 py-0.5 rounded-full transition-colors">
-                9 Models • 10,950+ Parts
+              <div className="min-h-[22px] flex items-center justify-center">
+                <span className="text-[10px] font-semibold text-slate-600 bg-slate-100 group-hover:bg-[#226AB3]/10 group-hover:text-[#226AB3] px-2.5 py-0.5 rounded-full transition-colors">
+                  9 Models • 10,950+ Parts
+                </span>
               </div>
             </Link>
 
             {/* 2. Bajaj */}
             <Link
               href="/brands?brand=bajaj#catalogue"
-              className="group bg-white rounded-2xl border border-[#e1e6ed] p-4 text-center shadow-xs hover:shadow-md hover:border-[#00539F] hover:-translate-y-0.5 transition-all flex flex-col items-center justify-center gap-2 min-h-[96px]"
+              className="group bg-white rounded-2xl border border-[#e1e6ed] p-4 sm:p-5 text-center shadow-xs hover:shadow-md hover:border-[#226AB3] hover:-translate-y-0.5 transition-all flex flex-col items-center justify-between gap-2.5 min-h-[120px]"
             >
-              <div className="flex items-center gap-2">
-                <svg viewBox="0 0 100 80" className="h-6 w-auto shrink-0" fill="none">
-                  <path d="M15 15 L48 15 C62 15 72 23 72 35 C72 44 65 50 54 53 C68 56 76 64 76 75 C76 87 64 95 48 95 L15 95 Z M32 30 L32 45 L46 45 C52 45 56 42 56 37 C56 33 52 30 46 30 Z M32 58 L32 78 L48 78 C55 78 60 74 60 68 C60 62 55 58 48 58 Z" fill="#00539F" />
-                </svg>
-                <span className="text-lg font-black tracking-wider text-[#00539F] group-hover:text-[#003970] transition-colors">
-                  BAJAJ
-                </span>
+              <div className="h-12 w-full flex items-center justify-center">
+                <img
+                  src="/images/brands/bajaj.png"
+                  alt="Bajaj"
+                  className="max-h-9 max-w-[140px] w-auto object-contain group-hover:scale-105 transition-transform duration-300"
+                />
               </div>
-              <div className="text-[10px] font-semibold text-slate-500 bg-slate-100 group-hover:bg-[#00539F]/10 group-hover:text-[#00539F] px-2.5 py-0.5 rounded-full transition-colors">
-                2 Models • 2,318+ Parts
+              <div className="min-h-[22px] flex items-center justify-center">
+                <span className="text-[10px] font-semibold text-slate-600 bg-slate-100 group-hover:bg-[#226AB3]/10 group-hover:text-[#226AB3] px-2.5 py-0.5 rounded-full transition-colors">
+                  2 Models • 2,318+ Parts
+                </span>
               </div>
             </Link>
 
             {/* 3. Aprilia */}
             <Link
               href="/brands?brand=aprilia#catalogue"
-              className="group bg-white rounded-2xl border border-[#e1e6ed] p-4 text-center shadow-xs hover:shadow-md hover:border-[#D31145] hover:-translate-y-0.5 transition-all flex flex-col items-center justify-center gap-2 min-h-[96px]"
+              className="group bg-white rounded-2xl border border-[#e1e6ed] p-4 sm:p-5 text-center shadow-xs hover:shadow-md hover:border-[#D31145] hover:-translate-y-0.5 transition-all flex flex-col items-center justify-between gap-2.5 min-h-[120px]"
             >
-              <div className="flex items-center gap-2">
-                <span className="inline-block bg-[#D31145] text-white font-black italic tracking-tight text-sm px-2 py-0.5 rounded shadow-2xs group-hover:scale-105 transition-transform">
-                  racing
-                </span>
-                <span className="text-lg font-black tracking-tight text-[#D31145] italic lowercase">
-                  aprilia
-                </span>
+              <div className="h-12 w-full flex items-center justify-center">
+                <img
+                  src="/images/brands/aprilia.png"
+                  alt="Aprilia"
+                  className="max-h-10 max-w-[130px] w-auto object-contain group-hover:scale-105 transition-transform duration-300"
+                />
               </div>
-              <div className="text-[10px] font-semibold text-slate-500 bg-slate-100 group-hover:bg-[#D31145]/10 group-hover:text-[#D31145] px-2.5 py-0.5 rounded-full transition-colors">
-                5 Models • 3,924+ Parts
+              <div className="min-h-[22px] flex items-center justify-center">
+                <span className="text-[10px] font-semibold text-slate-600 bg-slate-100 group-hover:bg-[#D31145]/10 group-hover:text-[#D31145] px-2.5 py-0.5 rounded-full transition-colors">
+                  5 Models • 3,924+ Parts
+                </span>
               </div>
             </Link>
 
             {/* 4. Vespa */}
             <Link
               href="/brands?brand=vespa#catalogue"
-              className="group bg-white rounded-2xl border border-[#e1e6ed] p-4 text-center shadow-xs hover:shadow-md hover:border-[#00875A] hover:-translate-y-0.5 transition-all flex flex-col items-center justify-center gap-2 min-h-[96px]"
+              className="group bg-white rounded-2xl border border-[#e1e6ed] p-4 sm:p-5 text-center shadow-xs hover:shadow-md hover:border-[#D31145] hover:-translate-y-0.5 transition-all flex flex-col items-center justify-between gap-2.5 min-h-[120px]"
             >
-              <div className="flex items-center gap-2">
-                <span className="text-xl sm:text-2xl font-black italic tracking-tight text-[#00875A] font-serif group-hover:scale-105 transition-transform">
-                  Vespa
-                </span>
+              <div className="h-12 w-full flex items-center justify-center">
+                <img
+                  src="/images/brands/vespa.png"
+                  alt="Vespa"
+                  className="max-h-10 max-w-[135px] w-auto object-contain group-hover:scale-105 transition-transform duration-300"
+                />
               </div>
-              <div className="text-[10px] font-semibold text-slate-500 bg-slate-100 group-hover:bg-[#00875A]/10 group-hover:text-[#00875A] px-2.5 py-0.5 rounded-full transition-colors">
-                2 Models • 1,781+ Parts
+              <div className="min-h-[22px] flex items-center justify-center">
+                <span className="text-[10px] font-semibold text-slate-600 bg-slate-100 group-hover:bg-[#D31145]/10 group-hover:text-[#D31145] px-2.5 py-0.5 rounded-full transition-colors">
+                  2 Models • 1,781+ Parts
+                </span>
               </div>
             </Link>
 
             {/* 5. Yamaha */}
             <Link
               href="/brands?brand=yamaha#catalogue"
-              className="group bg-white rounded-2xl border border-[#e1e6ed] p-4 text-center shadow-xs hover:shadow-md hover:border-[#E60012] hover:-translate-y-0.5 transition-all flex flex-col items-center justify-center gap-2 min-h-[96px]"
+              className="group bg-white rounded-2xl border border-[#e1e6ed] p-4 sm:p-5 text-center shadow-xs hover:shadow-md hover:border-[#E60012] hover:-translate-y-0.5 transition-all flex flex-col items-center justify-between gap-2.5 min-h-[120px]"
             >
-              <div className="flex items-center gap-2">
-                <svg viewBox="0 0 100 100" className="h-6 w-auto shrink-0" fill="none">
-                  <circle cx="50" cy="50" r="45" stroke="#E60012" strokeWidth="7" fill="none" />
-                  <path d="M50 16 L50 50 M25 68 L50 50 M75 68 L50 50" stroke="#E60012" strokeWidth="7" strokeLinecap="round" />
-                  <circle cx="50" cy="50" r="8" fill="#E60012" />
-                </svg>
-                <span className="text-lg font-black tracking-wider text-[#E60012] group-hover:text-[#b8000e] transition-colors">
-                  YAMAHA
+              <div className="h-12 w-full flex items-center justify-center">
+                <img
+                  src="/images/brands/yamaha.png"
+                  alt="Yamaha"
+                  className="max-h-9 max-w-[145px] w-auto object-contain group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <div className="min-h-[22px] flex items-center justify-center">
+                <span className="text-[10px] font-semibold text-slate-600 bg-slate-100 group-hover:bg-[#E60012]/10 group-hover:text-[#E60012] px-2.5 py-0.5 rounded-full transition-colors">
+                  1 Model • 707+ Parts
                 </span>
               </div>
-              <div className="text-[10px] font-semibold text-slate-500 bg-slate-100 group-hover:bg-[#E60012]/10 group-hover:text-[#E60012] px-2.5 py-0.5 rounded-full transition-colors">
-                1 Model • 707+ Parts
+            </Link>
+
+            {/* 6. Hero (Badge kept clean/empty as requested) */}
+            <Link
+              href="/contact"
+              className="group bg-white rounded-2xl border border-[#e1e6ed] p-4 sm:p-5 text-center shadow-xs hover:shadow-md hover:border-[#226AB3] hover:-translate-y-0.5 transition-all flex flex-col items-center justify-between gap-2.5 min-h-[120px]"
+            >
+              <div className="h-12 w-full flex items-center justify-center">
+                <img
+                  src="/images/brands/hero.png"
+                  alt="Hero MotoCorp"
+                  className="max-h-11 max-w-[120px] w-auto object-contain group-hover:scale-105 transition-transform duration-300"
+                />
               </div>
+              <div className="min-h-[22px]" aria-hidden="true" />
+            </Link>
+
+            {/* 7. Royal Enfield (Badge kept clean/empty as requested) */}
+            <Link
+              href="/contact"
+              className="group bg-white rounded-2xl border border-[#e1e6ed] p-4 sm:p-5 text-center shadow-xs hover:shadow-md hover:border-[#226AB3] hover:-translate-y-0.5 transition-all flex flex-col items-center justify-between gap-2.5 min-h-[120px]"
+            >
+              <div className="h-12 w-full flex items-center justify-center">
+                <img
+                  src="/images/brands/royal-enfield.png"
+                  alt="Royal Enfield"
+                  className="max-h-10 max-w-[135px] w-auto object-contain group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <div className="min-h-[22px]" aria-hidden="true" />
+            </Link>
+
+            {/* 8. TVS (Badge kept clean/empty as requested) */}
+            <Link
+              href="/contact"
+              className="group bg-white rounded-2xl border border-[#e1e6ed] p-4 sm:p-5 text-center shadow-xs hover:shadow-md hover:border-[#226AB3] hover:-translate-y-0.5 transition-all flex flex-col items-center justify-between gap-2.5 min-h-[120px]"
+            >
+              <div className="h-12 w-full flex items-center justify-center">
+                <img
+                  src="/images/brands/tvs.png"
+                  alt="TVS Motor"
+                  className="max-h-10 max-w-[125px] w-auto object-contain group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <div className="min-h-[22px]" aria-hidden="true" />
             </Link>
 
           </div>

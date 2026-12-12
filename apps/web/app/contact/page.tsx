@@ -64,7 +64,7 @@ export default function ContactPage() {
           Direct B2B Export Communications
         </span>
         <h1 className="text-3xl sm:text-5xl font-black text-navy-900 tracking-tight">
-          Contact ALISONS GENERAL TRADING LLP
+          ALISONS GENERAL TRADING LLP
         </h1>
         <p className="text-xs sm:text-sm text-slate-600 leading-relaxed max-w-xl mx-auto">
           Send us your required motorcycle, scooter, or tuk-tuk part numbers, product lists, or container requirements. Our international sales desk will prepare an official export proforma invoice.
