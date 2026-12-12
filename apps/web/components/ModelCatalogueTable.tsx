@@ -265,7 +265,7 @@ export default function ModelCatalogueTable({
     <div id="catalogue-table" className="space-y-6">
       {/* Toast Alert */}
       {toastMsg && (
-        <div className="fixed bottom-6 right-6 z-50 bg-[#102b4c] text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-xl shadow-2xl border border-white/20 animate-in fade-in slide-in-from-bottom-2 flex items-center gap-2">
+        <div className="fixed bottom-6 right-6 z-50 bg-[#226AB3] text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-xl shadow-2xl border border-white/20 animate-in fade-in slide-in-from-bottom-2 flex items-center gap-2">
           <span className="w-2 h-2 rounded-full bg-[#f36b21]" />
           <span>{toastMsg}</span>
         </div>
@@ -277,7 +277,7 @@ export default function ModelCatalogueTable({
             <span className="text-xs font-bold uppercase tracking-wider text-[#f36b21]">
               Verified Technical Diagrams &amp; OEM Database
             </span>
-            <h2 className="text-2xl sm:text-3xl font-black text-[#102b4c] tracking-tight mt-1">
+            <h2 className="text-2xl sm:text-3xl font-black text-[#226AB3] tracking-tight mt-1">
               Parts Finder with Exploded Schematic Diagrams
             </h2>
             <p className="text-xs sm:text-sm text-slate-500 mt-1 max-w-2xl">
@@ -289,7 +289,7 @@ export default function ModelCatalogueTable({
             <button
               type="button"
               onClick={handleExportFilteredCsv}
-              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#102b4c] bg-white hover:bg-slate-50 px-3.5 py-2 rounded-xl border border-slate-200 shadow-2xs transition-colors cursor-pointer"
+              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#226AB3] bg-white hover:bg-slate-50 px-3.5 py-2 rounded-xl border border-slate-200 shadow-2xs transition-colors cursor-pointer"
             >
               <FileSpreadsheet className="w-4 h-4 text-emerald-600" />
               <span>Export CSV</span>
@@ -297,7 +297,7 @@ export default function ModelCatalogueTable({
             <button
               type="button"
               onClick={handleResetFilters}
-              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-slate-600 hover:text-[#102b4c] bg-white hover:bg-slate-50 px-3 py-2 rounded-xl border border-slate-200 shadow-2xs transition-colors cursor-pointer"
+              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-slate-600 hover:text-[#226AB3] bg-white hover:bg-slate-50 px-3 py-2 rounded-xl border border-slate-200 shadow-2xs transition-colors cursor-pointer"
             >
               <RotateCcw className="w-3.5 h-3.5" />
               <span>Reset</span>
@@ -322,7 +322,7 @@ export default function ModelCatalogueTable({
             onClick={() => handleBrandSelect('ALL')}
             className={`px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer ${
               selectedBrand === 'ALL'
-                ? 'bg-[#102b4c] text-white shadow-sm'
+                ? 'bg-[#226AB3] text-white shadow-sm'
                 : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50'
             }`}
           >
@@ -337,7 +337,7 @@ export default function ModelCatalogueTable({
               onClick={() => handleBrandSelect(b.name)}
               className={`px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer flex items-center gap-2 ${
                 selectedBrand === b.name
-                  ? 'bg-[#102b4c] text-white shadow-sm ring-2 ring-[#f36b21]/30'
+                  ? 'bg-[#226AB3] text-white shadow-sm ring-2 ring-[#f36b21]/30'
                   : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50'
               }`}
             >
@@ -408,13 +408,13 @@ export default function ModelCatalogueTable({
             value={searchQuery}
             onChange={(e) => { setSearchQuery(e.target.value); setCurrentPage(1); }}
             placeholder="Search Part No (e.g. 39 1013 21, 11170-02L10-000), description, or Plate/FIG..."
-            className="w-full bg-white text-xs sm:text-sm text-[#102b4c] pl-10 pr-9 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#f36b21]"
+            className="w-full bg-white text-xs sm:text-sm text-[#226AB3] pl-10 pr-9 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#f36b21]"
           />
           {searchQuery && (
             <button
               type="button"
               onClick={() => { setSearchQuery(''); setCurrentPage(1); }}
-              className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-[#102b4c] p-0.5 rounded cursor-pointer"
+              className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-[#226AB3] p-0.5 rounded cursor-pointer"
               title="Clear search"
             >
               <X className="w-4 h-4" />
@@ -427,7 +427,7 @@ export default function ModelCatalogueTable({
           <select
             value={selectedCategory}
             onChange={(e) => { setSelectedCategory(e.target.value); setCurrentPage(1); }}
-            className="w-full bg-white text-xs sm:text-sm text-[#102b4c] px-3 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#f36b21] cursor-pointer"
+            className="w-full bg-white text-xs sm:text-sm text-[#226AB3] px-3 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#f36b21] cursor-pointer"
           >
             <option value="ALL">All Assemblies / Figures ({availableCategories.length})</option>
             {availableCategories.map((c) => (
@@ -445,7 +445,7 @@ export default function ModelCatalogueTable({
               onClick={() => setViewMode('grid')}
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer ${
                 viewMode === 'grid'
-                  ? 'bg-[#102b4c] text-white shadow-2xs'
+                  ? 'bg-[#226AB3] text-white shadow-2xs'
                   : 'text-slate-600 hover:text-navy-900 hover:bg-slate-100'
               }`}
               title="Diagram Card View (as requested)"
@@ -458,7 +458,7 @@ export default function ModelCatalogueTable({
               onClick={() => setViewMode('table')}
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer ${
                 viewMode === 'table'
-                  ? 'bg-[#102b4c] text-white shadow-2xs'
+                  ? 'bg-[#226AB3] text-white shadow-2xs'
                   : 'text-slate-600 hover:text-navy-900 hover:bg-slate-100'
               }`}
               title="Table List View"
@@ -472,7 +472,7 @@ export default function ModelCatalogueTable({
           <select
             value={pageSize}
             onChange={(e) => { setPageSize(Number(e.target.value)); setCurrentPage(1); }}
-            className="bg-white text-xs font-semibold text-[#102b4c] px-2.5 py-2 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#f36b21] cursor-pointer"
+            className="bg-white text-xs font-semibold text-[#226AB3] px-2.5 py-2 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#f36b21] cursor-pointer"
             title="Rows per page"
           >
             <option value={8}>8 per page</option>
@@ -481,7 +481,7 @@ export default function ModelCatalogueTable({
             <option value={48}>48 per page</option>
           </select>
 
-          <span className="text-xs font-bold text-[#102b4c] bg-white border border-[#aebdce] px-2.5 py-2 rounded-xl whitespace-nowrap shadow-2xs font-mono">
+          <span className="text-xs font-bold text-[#226AB3] bg-white border border-[#aebdce] px-2.5 py-2 rounded-xl whitespace-nowrap shadow-2xs font-mono">
             {total.toLocaleString()}
           </span>
         </div>
@@ -509,7 +509,7 @@ export default function ModelCatalogueTable({
       ========================================================================= */}
       {pageItems.length === 0 ? (
         <div className="bg-white rounded-3xl border border-slate-200 p-12 text-center space-y-2">
-          <p className="text-base font-bold text-[#102b4c]">No parts matched your filter criteria.</p>
+          <p className="text-base font-bold text-[#226AB3]">No parts matched your filter criteria.</p>
           <p className="text-xs text-slate-500">Try searching another part name or number, or click Reset.</p>
         </div>
       ) : viewMode === 'grid' ? (
@@ -545,7 +545,7 @@ export default function ModelCatalogueTable({
 
                   {/* Top-Left Badges: PLATE / FIG and REF # (Yellow/Amber) */}
                   <div className="absolute top-2.5 left-2.5 flex items-center gap-1.5 flex-wrap max-w-[85%] z-10">
-                    <span className="px-2 py-0.5 rounded-md bg-[#102b4c] text-white text-[10px] sm:text-[11px] font-bold shadow-2xs">
+                    <span className="px-2 py-0.5 rounded-md bg-[#226AB3] text-white text-[10px] sm:text-[11px] font-bold shadow-2xs">
                       {p.fig}
                     </span>
                     {p.refNo && (
@@ -584,7 +584,7 @@ export default function ModelCatalogueTable({
                     </div>
 
                     {/* Part Description / Name in bold */}
-                    <h4 className="font-extrabold text-xs sm:text-sm text-[#102b4c] leading-snug line-clamp-2" title={p.desc}>
+                    <h4 className="font-extrabold text-xs sm:text-sm text-[#226AB3] leading-snug line-clamp-2" title={p.desc}>
                       {p.desc}
                     </h4>
                   </div>
@@ -609,7 +609,7 @@ export default function ModelCatalogueTable({
                         className={`px-2.5 py-1 rounded-md text-xs font-bold transition-all cursor-pointer ${
                           inCartQty > 0
                             ? 'bg-emerald-600 hover:bg-emerald-700 text-white'
-                            : 'bg-[#102b4c] hover:bg-[#f36b21] text-white'
+                            : 'bg-[#226AB3] hover:bg-[#f36b21] text-white'
                         }`}
                       >
                         {inCartQty > 0 ? `✓ (${inCartQty})` : '+ Add'}
@@ -627,7 +627,7 @@ export default function ModelCatalogueTable({
           <div className="overflow-x-auto scrollbar-thin">
             <table className="w-full text-left border-collapse min-w-[720px]">
               <thead>
-                <tr className="bg-[#102b4c] text-white text-xs uppercase tracking-wider font-bold">
+                <tr className="bg-[#226AB3] text-white text-xs uppercase tracking-wider font-bold">
                   <th className="py-3.5 px-4">Diagram</th>
                   <th className="py-3.5 px-4">Brand &amp; Model</th>
                   <th className="py-3.5 px-4">Figure / Plate</th>
@@ -673,7 +673,7 @@ export default function ModelCatalogueTable({
                       </td>
                       <td className="py-3 px-4">
                         <div className="flex items-center gap-1.5">
-                          <span className="text-xs font-bold text-[#102b4c]">{p.fig}</span>
+                          <span className="text-xs font-bold text-[#226AB3]">{p.fig}</span>
                           {p.refNo && (
                             <span className="px-1.5 py-0.2 rounded bg-amber-100 text-amber-900 text-[10px] font-bold">
                               #{p.refNo}
@@ -686,13 +686,13 @@ export default function ModelCatalogueTable({
                       </td>
                       <td className="py-3 px-4 whitespace-nowrap">
                         <div className="inline-flex items-center gap-1.5">
-                          <code className="font-mono text-xs font-bold bg-slate-100 text-[#102b4c] px-2 py-0.5 rounded border border-slate-200">
+                          <code className="font-mono text-xs font-bold bg-slate-100 text-[#226AB3] px-2 py-0.5 rounded border border-slate-200">
                             {p.partNo}
                           </code>
                           <button
                             type="button"
                             onClick={() => copyText(p.partNo, `Copied ${p.partNo}`)}
-                            className="p-1 rounded hover:bg-slate-200 text-slate-400 hover:text-[#102b4c] cursor-pointer"
+                            className="p-1 rounded hover:bg-slate-200 text-slate-400 hover:text-[#226AB3] cursor-pointer"
                             title="Copy OEM Part Number"
                           >
                             <Copy className="w-3.5 h-3.5" />
@@ -708,7 +708,7 @@ export default function ModelCatalogueTable({
                           className={`inline-flex items-center gap-1 text-xs font-bold px-3 py-1.5 rounded-lg transition-colors cursor-pointer ${
                             inCartQty > 0
                               ? 'bg-emerald-600 hover:bg-emerald-700 text-white'
-                              : 'bg-[#102b4c] hover:bg-[#f36b21] text-white'
+                              : 'bg-[#226AB3] hover:bg-[#f36b21] text-white'
                           }`}
                         >
                           {inCartQty > 0 ? (
@@ -739,7 +739,7 @@ export default function ModelCatalogueTable({
       <div className="bg-slate-50 px-4 py-3.5 rounded-2xl border border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm">
         <div className="flex items-center gap-3">
           <span className="text-slate-600 font-medium">
-            Showing <span className="font-bold text-[#102b4c]">{showStart}–{showEnd}</span> of <span className="font-bold text-[#102b4c]">{total.toLocaleString()}</span>
+            Showing <span className="font-bold text-[#226AB3]">{showStart}–{showEnd}</span> of <span className="font-bold text-[#226AB3]">{total.toLocaleString()}</span>
           </span>
         </div>
 
@@ -748,18 +748,18 @@ export default function ModelCatalogueTable({
             type="button"
             onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
             disabled={safePage <= 1}
-            className="px-3.5 py-1.5 rounded-lg bg-white border border-slate-300 text-[#102b4c] font-semibold hover:bg-slate-100 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
+            className="px-3.5 py-1.5 rounded-lg bg-white border border-slate-300 text-[#226AB3] font-semibold hover:bg-slate-100 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
           >
             Previous
           </button>
-          <span className="font-bold text-[#102b4c] px-2 font-mono">
+          <span className="font-bold text-[#226AB3] px-2 font-mono">
             Page {safePage} / {totalPages}
           </span>
           <button
             type="button"
             onClick={() => setCurrentPage((p) => Math.min(totalPages, p + 1))}
             disabled={safePage >= totalPages}
-            className="px-3.5 py-1.5 rounded-lg bg-white border border-slate-300 text-[#102b4c] font-semibold hover:bg-slate-100 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
+            className="px-3.5 py-1.5 rounded-lg bg-white border border-slate-300 text-[#226AB3] font-semibold hover:bg-slate-100 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
           >
             Next
           </button>
@@ -771,7 +771,7 @@ export default function ModelCatalogueTable({
       ========================================================================= */}
       {selectedDiagramPart && (
         <div
-          className="fixed inset-0 z-50 bg-[#041120]/80 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6 animate-in fade-in duration-200"
+          className="fixed inset-0 z-50 bg-[#103459]/80 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6 animate-in fade-in duration-200"
           onClick={() => setSelectedDiagramPart(null)}
         >
           <div
@@ -779,7 +779,7 @@ export default function ModelCatalogueTable({
             onClick={(e) => e.stopPropagation()}
           >
             {/* Modal Header */}
-            <div className="bg-[#102b4c] text-white px-5 py-4 flex items-center justify-between border-b border-[#183c63]">
+            <div className="bg-[#226AB3] text-white px-5 py-4 flex items-center justify-between border-b border-[#19528D]">
               <div className="flex items-center gap-2.5 flex-wrap">
                 <span className="px-2.5 py-0.5 rounded-md bg-[#f36b21] text-white text-xs font-bold">
                   {selectedDiagramPart.fig}
@@ -853,7 +853,7 @@ export default function ModelCatalogueTable({
             <div className="p-4 sm:p-5 bg-white border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3">
               <div>
                 <span className="text-xs text-sky-600 font-semibold">{selectedDiagramPart.category}</span>
-                <h4 className="text-sm sm:text-base font-black text-[#102b4c]">
+                <h4 className="text-sm sm:text-base font-black text-[#226AB3]">
                   {selectedDiagramPart.desc}
                 </h4>
                 <div className="flex items-center gap-3 mt-1 text-xs">
@@ -871,7 +871,7 @@ export default function ModelCatalogueTable({
                 <button
                   type="button"
                   onClick={() => copyText(selectedDiagramPart.partNo, `Copied ${selectedDiagramPart.partNo}`)}
-                  className="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-xs font-bold text-[#102b4c] cursor-pointer"
+                  className="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-xs font-bold text-[#226AB3] cursor-pointer"
                 >
                   <Copy className="w-3.5 h-3.5" />
                   <span>Copy Part No</span>

@@ -54,7 +54,7 @@ export default function Header({ onOpenDrawer }: HeaderProps) {
   return (
     <>
       {/* 1. TOP EXPORT INFO BAR */}
-      <div className="bg-[#0a203a] text-[#e8f0fa] text-xs border-b border-white/10 select-none">
+      <div className="bg-[#19528D] text-[#eef5fc] text-xs border-b border-white/15 select-none">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-3">
           <div className="flex flex-wrap items-center gap-x-5 gap-y-1">
             <span className="inline-flex items-center gap-1.5 opacity-90">
@@ -77,8 +77,8 @@ export default function Header({ onOpenDrawer }: HeaderProps) {
             </a>
           </div>
           <div className="flex items-center gap-3">
-            <span className="text-slate-400 text-[11px]">Follow Us:</span>
-            <div className="flex items-center gap-3 text-slate-300 font-bold text-xs">
+            <span className="text-blue-200 text-[11px]">Follow Us:</span>
+            <div className="flex items-center gap-3 text-blue-100 font-bold text-xs">
               <a href="#" className="hover:text-brand-orange transition-colors">in</a>
               <a href="#" className="hover:text-brand-orange transition-colors">◎</a>
               <a href="#" className="hover:text-brand-orange transition-colors">▶</a>
@@ -103,10 +103,10 @@ export default function Header({ onOpenDrawer }: HeaderProps) {
                 <g transform="translate(2,2)">
                   <path
                     d="M106.5,53.3 L117.8,55.4 L117.8,64.6 L106.5,66.7 L103.7,77.4 L112.3,85.0 L107.8,92.9 L96.9,89.1 L89.1,96.9 L92.9,107.8 L85.0,112.3 L77.4,103.7 L66.7,106.5 L64.6,117.8 L55.4,117.8 L53.3,106.5 L42.6,103.7 L35.0,112.3 L27.1,107.8 L30.9,96.9 L23.1,89.1 L12.2,92.9 L7.7,85.0 L16.3,77.4 L13.5,66.7 L2.2,64.6 L2.2,55.4 L13.5,53.3 L16.3,42.6 L7.7,35.0 L12.2,27.1 L23.1,30.9 L30.9,23.1 L27.1,12.2 L35.0,7.7 L42.6,16.3 L53.3,13.5 L55.4,2.2 L64.6,2.2 L66.7,13.5 L77.4,16.3 L85.0,7.7 L92.9,12.2 L89.1,23.1 L96.9,30.9 L107.8,27.1 L112.3,35.0 L103.7,42.6 Z M94,60 A34,34 0 1,0 26,60 A34,34 0 1,0 94,60 Z"
-                    fill="#0B2545"
+                    fill="#226AB3"
                     fillRule="evenodd"
                   />
-                  <circle cx="60" cy="62" r="26" fill="#0B2545" />
+                  <circle cx="60" cy="62" r="26" fill="#226AB3" />
                   <ellipse cx="60" cy="62" rx="14" ry="26" fill="none" stroke="#FFFFFF" strokeWidth="2" />
                   <line x1="60" y1="36" x2="60" y2="88" stroke="#FFFFFF" strokeWidth="2" />
                   <line x1="34" y1="62" x2="86" y2="62" stroke="#FFFFFF" strokeWidth="2" />

@@ -5,7 +5,7 @@ import Link from 'next/link';
 
 export default function Footer() {
   return (
-    <footer id="contact" className="bg-[#071d35] text-[#d5e0eb] text-xs selection:bg-[#f36b21]/30">
+    <footer id="contact" className="bg-gradient-to-b from-[#226AB3] to-[#1A5591] text-[#eef5fc] text-xs selection:bg-[#f36b21]/30">
       {/* Main 5-Column Sitemap Grid */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-6">
@@ -21,12 +21,12 @@ export default function Footer() {
                 <div className="text-lg font-black tracking-tight text-white">
                   HASTINA <span className="text-[#f36b21]">MOTOR PARTS</span>
                 </div>
-                <div className="text-[10px] font-semibold tracking-wider text-[#aebed0] uppercase">
+                <div className="text-[10px] font-semibold tracking-wider text-[#d5e7fa] uppercase">
                   ALISONS GENERAL TRADING LLP
                 </div>
               </div>
             </Link>
-            <p className="text-[11px] text-[#b9c8d7] leading-relaxed max-w-sm">
+            <p className="text-[11px] text-[#dcebfa] leading-relaxed max-w-sm">
               Global automotive spare parts trading company, specializing in import, export, sourcing and wholesale supply.
             </p>
             <div className="flex items-center gap-3 text-slate-300 font-bold text-xs pt-1">
@@ -41,7 +41,7 @@ export default function Footer() {
             <h3 className="text-xs font-bold uppercase tracking-wider text-white">
               Quick Links
             </h3>
-            <ul className="space-y-1.5 text-[11px] text-[#b9c8d7]">
+            <ul className="space-y-1.5 text-[11px] text-[#dcebfa]">
               <li>
                 <Link href="/" className="hover:text-[#f36b21] transition-colors">
                   Home
@@ -75,7 +75,7 @@ export default function Footer() {
             <h3 className="text-xs font-bold uppercase tracking-wider text-white">
               Products
             </h3>
-            <ul className="space-y-1.5 text-[11px] text-[#b9c8d7]">
+            <ul className="space-y-1.5 text-[11px] text-[#dcebfa]">
               <li>
                 <Link href="/products" className="hover:text-[#f36b21] transition-colors">
                   All Products
@@ -104,7 +104,7 @@ export default function Footer() {
             <h3 className="text-xs font-bold uppercase tracking-wider text-white">
               Company
             </h3>
-            <ul className="space-y-1.5 text-[11px] text-[#b9c8d7]">
+            <ul className="space-y-1.5 text-[11px] text-[#dcebfa]">
               <li>
                 <Link href="/about" className="hover:text-[#f36b21] transition-colors">
                   About Us
@@ -133,7 +133,7 @@ export default function Footer() {
             <h3 className="text-xs font-bold uppercase tracking-wider text-white">
               Get in Touch
             </h3>
-            <div className="space-y-1.5 text-[11px] text-[#b9c8d7]">
+            <div className="space-y-1.5 text-[11px] text-[#dcebfa]">
               <p>☏ &nbsp;<a href="tel:+919717829768" className="hover:text-white transition-colors">+91 97178 29768</a></p>
               <p>
                 <a href="mailto:contect@hastinamotorparts.in" className="hover:text-[#f36b21] transition-colors">
@@ -156,8 +156,8 @@ export default function Footer() {
       </div>
 
       {/* Bottom Legal Bar */}
-      <div className="border-t border-[#2c4159] py-4 bg-[#05162a]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-3 text-[11px] text-[#aebed0]">
+      <div className="border-t border-white/15 py-4 bg-[#15477A]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-3 text-[11px] text-[#d5e7fa]">
           <div>
             © 2026 Hastina Motor Parts | Alisons General Trading LLP. All Rights Reserved.
           </div>
@@ -167,7 +167,7 @@ export default function Footer() {
               href="https://misbahitech.in/"
               target="_blank"
               rel="noopener noreferrer"
-              className="font-bold text-[#f36b21] hover:text-white hover:underline transition-colors"
+              className="font-bold text-[#ff8a47] hover:text-white hover:underline transition-colors"
             >
               Misbahi Tech
             </a>
@@ -176,7 +176,7 @@ export default function Footer() {
             <Link href="/privacy" className="hover:text-white transition-colors">
               Privacy Policy
             </Link>
-            <span className="text-[#2c4159]">|</span>
+            <span className="text-white/30">|</span>
             <Link href="/terms" className="hover:text-white transition-colors">
               Terms &amp; Conditions
             </Link>

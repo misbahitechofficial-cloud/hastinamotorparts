@@ -286,7 +286,7 @@ export default function HomePage() {
 
       {/* Toast Notification */}
       {toastMsg && (
-        <div className="fixed bottom-5 right-5 z-50 bg-[#102b4c] text-white text-xs sm:text-sm font-semibold px-4 py-3 rounded-xl shadow-2xl border border-white/20 flex items-center gap-2 animate-in fade-in slide-in-from-bottom-2">
+        <div className="fixed bottom-5 right-5 z-50 bg-[#226AB3] text-white text-xs sm:text-sm font-semibold px-4 py-3 rounded-xl shadow-2xl border border-white/20 flex items-center gap-2 animate-in fade-in slide-in-from-bottom-2">
           <CheckCircle2 className="w-4 h-4 text-[#f36b21]" />
           <span>{toastMsg}</span>
         </div>
@@ -297,28 +297,28 @@ export default function HomePage() {
       ========================================================================= */}
       <section
         id="home"
-        className="relative min-h-[460px] md:min-h-[520px] bg-[#061b31] text-white overflow-hidden flex items-center"
+        className="relative min-h-[460px] md:min-h-[520px] bg-[#226AB3] text-white overflow-hidden flex items-center"
         style={{
-          backgroundImage: `linear-gradient(90deg, rgba(6, 27, 49, 0.94) 0%, rgba(8, 34, 60, 0.82) 42%, rgba(8, 34, 60, 0.22) 100%), url('/images/hastina-hero-banner.jpg')`,
+          backgroundImage: `linear-gradient(90deg, rgba(24, 79, 136, 0.90) 0%, rgba(34, 106, 179, 0.62) 38%, rgba(34, 106, 179, 0.05) 72%), url('/images/hastina-hero-banner.jpg?v=2')`,
           backgroundPosition: 'center right',
           backgroundSize: 'cover',
           backgroundRepeat: 'no-repeat'
         }}
       >
-        <div className="absolute inset-0 bg-gradient-to-r from-[#061b31]/60 via-transparent to-transparent pointer-events-none" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#184f88]/45 via-transparent to-transparent pointer-events-none" />
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 z-10 w-full">
           <div className="max-w-2xl">
-            <div className="text-[11px] sm:text-xs font-black tracking-[4px] uppercase text-[#d8e6f4] mb-3">
+            <div className="text-[11px] sm:text-xs font-black tracking-[4px] uppercase text-[#e3f0fc] mb-3">
               IMPORT &nbsp;|&nbsp; EXPORT &nbsp;|&nbsp; WHOLESALE SUPPLY
             </div>
 
             <h1 className="text-3xl sm:text-5xl lg:text-[54px] font-black uppercase tracking-tight leading-[1.08] mb-4">
               GLOBAL AUTOMOTIVE<br />
-              PARTS <span className="text-[#f36b21]">SOURCING &amp; SUPPLY</span>
+              PARTS <span className="text-[#ff853d]">SOURCING &amp; SUPPLY</span>
             </h1>
 
-            <p className="text-sm sm:text-base lg:text-lg text-[#e6edf5] leading-relaxed max-w-xl mb-6">
+            <p className="text-sm sm:text-base lg:text-lg text-[#f0f6fd] leading-relaxed max-w-xl mb-6">
               Your Trusted Partner for Automotive Spare Parts Trading, International Sourcing and Global Supply Solutions.
             </p>
 
@@ -333,7 +333,7 @@ export default function HomePage() {
               <button
                 type="button"
                 onClick={() => setIsQuoteModalOpen(true)}
-                className="inline-flex items-center gap-2 bg-transparent hover:bg-white hover:text-[#102b4c] text-white font-bold text-sm px-6 py-3.5 rounded-xl border border-white transition-all cursor-pointer"
+                className="inline-flex items-center gap-2 bg-transparent hover:bg-white hover:text-[#226AB3] text-white font-bold text-sm px-6 py-3.5 rounded-xl border border-white transition-all cursor-pointer"
               >
                 <ClipboardList className="w-4 h-4" />
                 <span>Request a Quote</span>
@@ -353,46 +353,46 @@ export default function HomePage() {
       {/* =========================================================================
           2. TRADE BAR (4-PILLAR STRIP)
       ========================================================================= */}
-      <section className="bg-[#102b4c] text-white relative border-y border-[#183c63]">
+      <section className="bg-[#1A5591] text-white relative border-y border-[#3883CE]/40">
         {/* Angled orange chevron ends */}
         <div className="hidden lg:block absolute left-0 top-0 bottom-0 w-4 bg-[#f36b21] [clip-path:polygon(0_0,100%_0,0_100%)]" />
         <div className="hidden lg:block absolute right-0 top-0 bottom-0 w-4 bg-[#f36b21] [clip-path:polygon(100%_0,100%_100%,0_100%)]" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-5">
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 divide-y lg:divide-y-0 lg:divide-x divide-slate-600/50">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 divide-y lg:divide-y-0 lg:divide-x divide-white/15">
             {/* Pillar 1 */}
             <div className="flex items-center gap-3.5 px-2 sm:px-4 py-1">
-              <span className="text-2xl sm:text-3xl text-[#f36b21] shrink-0 font-bold">▤</span>
+              <span className="text-2xl sm:text-3xl text-[#ff853d] shrink-0 font-bold">▤</span>
               <div className="leading-tight">
                 <strong className="block text-xs sm:text-sm font-bold text-white">International<br className="hidden sm:block" /> Sourcing</strong>
-                <span className="text-[10px] sm:text-[11px] text-[#c8d5e2] block mt-0.5">Reliable supply network</span>
+                <span className="text-[10px] sm:text-[11px] text-[#dcebfa] block mt-0.5">Reliable supply network</span>
               </div>
             </div>
 
             {/* Pillar 2 */}
             <div className="flex items-center gap-3.5 px-2 sm:px-4 py-1">
-              <span className="text-2xl sm:text-3xl text-[#f36b21] shrink-0">📦</span>
+              <span className="text-2xl sm:text-3xl text-[#ff853d] shrink-0">📦</span>
               <div className="leading-tight">
                 <strong className="block text-xs sm:text-sm font-bold text-white">Wholesale<br className="hidden sm:block" /> Supply</strong>
-                <span className="text-[10px] sm:text-[11px] text-[#c8d5e2] block mt-0.5">Bulk orders &amp; distribution</span>
+                <span className="text-[10px] sm:text-[11px] text-[#dcebfa] block mt-0.5">Bulk orders &amp; distribution</span>
               </div>
             </div>
 
             {/* Pillar 3 */}
             <div className="flex items-center gap-3.5 px-2 sm:px-4 py-1 pt-3 lg:pt-1">
-              <span className="text-2xl sm:text-3xl text-[#f36b21] shrink-0">🚢</span>
+              <span className="text-2xl sm:text-3xl text-[#ff853d] shrink-0">🚢</span>
               <div className="leading-tight">
                 <strong className="block text-xs sm:text-sm font-bold text-white">Import &amp;<br className="hidden sm:block" /> Export</strong>
-                <span className="text-[10px] sm:text-[11px] text-[#c8d5e2] block mt-0.5">Global trade solutions</span>
+                <span className="text-[10px] sm:text-[11px] text-[#dcebfa] block mt-0.5">Global trade solutions</span>
               </div>
             </div>
 
             {/* Pillar 4 */}
             <div className="flex items-center gap-3.5 px-2 sm:px-4 py-1 pt-3 lg:pt-1">
-              <span className="text-2xl sm:text-3xl text-[#f36b21] shrink-0">🚚</span>
+              <span className="text-2xl sm:text-3xl text-[#ff853d] shrink-0">🚚</span>
               <div className="leading-tight">
                 <strong className="block text-xs sm:text-sm font-bold text-white">Logistics<br className="hidden sm:block" /> Support</strong>
-                <span className="text-[10px] sm:text-[11px] text-[#c8d5e2] block mt-0.5">On-time &amp; secure delivery</span>
+                <span className="text-[10px] sm:text-[11px] text-[#dcebfa] block mt-0.5">On-time &amp; secure delivery</span>
               </div>
             </div>
           </div>
@@ -407,7 +407,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
             {/* Left title */}
             <div className="md:col-span-4 lg:col-span-5">
-              <h2 className="text-xl sm:text-2xl font-black text-[#102b4c] tracking-tight">
+              <h2 className="text-xl sm:text-2xl font-black text-[#226AB3] tracking-tight">
                 Find the Right Part
               </h2>
               <p className="text-xs sm:text-sm text-[#44556c] mt-0.5 font-medium">
@@ -425,13 +425,13 @@ export default function HomePage() {
                     value={searchInput}
                     onChange={(e) => setSearchInput(e.target.value)}
                     placeholder="Enter Part Number / OEM / Product Name..."
-                    className="w-full text-xs sm:text-sm text-[#102b4c] pl-10 pr-9 py-3 sm:py-3.5 bg-transparent border-0 outline-none focus:ring-0 placeholder:text-slate-400"
+                    className="w-full text-xs sm:text-sm text-[#226AB3] pl-10 pr-9 py-3 sm:py-3.5 bg-transparent border-0 outline-none focus:ring-0 placeholder:text-slate-400"
                   />
                   {searchInput && (
                     <button
                       type="button"
                       onClick={handleClearSearch}
-                      className="absolute right-3 text-slate-400 hover:text-[#102b4c] p-1 cursor-pointer"
+                      className="absolute right-3 text-slate-400 hover:text-[#226AB3] p-1 cursor-pointer"
                     >
                       <X className="w-4 h-4" />
                     </button>
@@ -454,7 +454,7 @@ export default function HomePage() {
             {/* Results Header / Stats */}
             <div className="bg-blue-50/90 border border-blue-200 text-blue-900 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm">
               <div className="flex items-center gap-2">
-                <span className="font-extrabold text-[#102b4c]">Search Results:</span>
+                <span className="font-extrabold text-[#226AB3]">Search Results:</span>
                 <span>Found <strong>{total}</strong> parts matching &quot;{searchQuery}&quot; (Showing {showStart}–{showEnd})</span>
               </div>
 
@@ -465,8 +465,8 @@ export default function HomePage() {
                     type="button"
                     onClick={() => setViewMode('grid')}
                     className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-bold transition-all cursor-pointer ${viewMode === 'grid'
-                        ? 'bg-[#102b4c] text-white shadow-2xs'
-                        : 'text-slate-600 hover:text-[#102b4c]'
+                        ? 'bg-[#226AB3] text-white shadow-2xs'
+                        : 'text-slate-600 hover:text-[#226AB3]'
                       }`}
                   >
                     <LayoutGrid className="w-3.5 h-3.5" />
@@ -476,8 +476,8 @@ export default function HomePage() {
                     type="button"
                     onClick={() => setViewMode('table')}
                     className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-bold transition-all cursor-pointer ${viewMode === 'table'
-                        ? 'bg-[#102b4c] text-white shadow-2xs'
-                        : 'text-slate-600 hover:text-[#102b4c]'
+                        ? 'bg-[#226AB3] text-white shadow-2xs'
+                        : 'text-slate-600 hover:text-[#226AB3]'
                       }`}
                   >
                     <List className="w-3.5 h-3.5" />
@@ -491,7 +491,7 @@ export default function HomePage() {
                   <select
                     value={pageSize}
                     onChange={(e) => { setPageSize(Number(e.target.value)); setCurrentPage(1); }}
-                    className="bg-white border border-slate-300 rounded px-2 py-1 text-xs font-bold text-[#102b4c] cursor-pointer"
+                    className="bg-white border border-slate-300 rounded px-2 py-1 text-xs font-bold text-[#226AB3] cursor-pointer"
                   >
                     <option value={12}>12</option>
                     <option value={24}>24</option>
@@ -547,7 +547,7 @@ export default function HomePage() {
 
                         {/* Top-Left Badges: PLATE / FIG and REF # (Yellow/Amber) */}
                         <div className="absolute top-2.5 left-2.5 flex items-center gap-1.5 flex-wrap max-w-[85%] z-10">
-                          <span className="px-2 py-0.5 rounded-md bg-[#102b4c] text-white text-[10px] sm:text-[11px] font-bold shadow-2xs">
+                          <span className="px-2 py-0.5 rounded-md bg-[#226AB3] text-white text-[10px] sm:text-[11px] font-bold shadow-2xs">
                             {p.fig}
                           </span>
                           {p.refNo && (
@@ -585,7 +585,7 @@ export default function HomePage() {
                           </div>
 
                           {/* Part Description / Name in bold */}
-                          <h4 className="font-extrabold text-xs sm:text-sm text-[#102b4c] leading-snug line-clamp-2" title={p.desc}>
+                          <h4 className="font-extrabold text-xs sm:text-sm text-[#226AB3] leading-snug line-clamp-2" title={p.desc}>
                             {p.desc}
                           </h4>
                         </div>
@@ -618,7 +618,7 @@ export default function HomePage() {
                               }}
                               className={`px-2.5 py-1 rounded-md text-xs font-bold transition-all cursor-pointer ${inCartQty > 0
                                   ? 'bg-emerald-600 hover:bg-emerald-700 text-white'
-                                  : 'bg-[#102b4c] hover:bg-[#f36b21] text-white'
+                                  : 'bg-[#226AB3] hover:bg-[#f36b21] text-white'
                                 }`}
                             >
                               {inCartQty > 0 ? `✓ (${inCartQty})` : '+ Add'}
@@ -636,7 +636,7 @@ export default function HomePage() {
                 <div className="overflow-x-auto">
                   <table className="w-full text-left border-collapse min-w-[700px]">
                     <thead>
-                      <tr className="bg-[#102b4c] text-white text-xs uppercase tracking-wider font-bold">
+                      <tr className="bg-[#226AB3] text-white text-xs uppercase tracking-wider font-bold">
                         <th className="py-3 px-3">Diagram</th>
                         <th className="py-3 px-4">Model</th>
                         <th className="py-3 px-4">Figure / Assembly</th>
@@ -679,20 +679,20 @@ export default function HomePage() {
                               </div>
                             </td>
                             <td className="py-3 px-4">
-                              <div className="text-xs font-bold text-[#102b4c]">{p.fig}</div>
+                              <div className="text-xs font-bold text-[#226AB3]">{p.fig}</div>
                               <div className="text-[11px] text-slate-500 truncate max-w-[170px]" title={p.category}>
                                 {p.category}
                               </div>
                             </td>
                             <td className="py-3 px-4 whitespace-nowrap">
                               <div className="inline-flex items-center gap-1.5">
-                                <code className="font-mono text-xs font-bold bg-slate-100 text-[#102b4c] px-2 py-0.5 rounded border border-slate-200">
+                                <code className="font-mono text-xs font-bold bg-slate-100 text-[#226AB3] px-2 py-0.5 rounded border border-slate-200">
                                   {p.partNo}
                                 </code>
                                 <button
                                   type="button"
                                   onClick={() => copyText(p.partNo, `Copied ${p.partNo}`)}
-                                  className="text-slate-400 hover:text-[#102b4c] p-0.5 cursor-pointer"
+                                  className="text-slate-400 hover:text-[#226AB3] p-0.5 cursor-pointer"
                                   title="Copy Part Number"
                                 >
                                   <Copy className="w-3.5 h-3.5" />
@@ -715,7 +715,7 @@ export default function HomePage() {
                                 }}
                                 className={`inline-flex items-center gap-1 text-xs font-bold px-3 py-1.5 rounded-lg transition-all cursor-pointer ${inCartQty > 0
                                     ? 'bg-emerald-600 hover:bg-emerald-700 text-white'
-                                    : 'bg-[#102b4c] hover:bg-[#f36b21] text-white'
+                                    : 'bg-[#226AB3] hover:bg-[#f36b21] text-white'
                                   }`}
                               >
                                 {inCartQty > 0 ? (
@@ -750,18 +750,18 @@ export default function HomePage() {
                   type="button"
                   onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
                   disabled={safePage <= 1}
-                  className="px-3 py-1.5 rounded-lg bg-white border border-slate-300 text-[#102b4c] font-semibold hover:bg-slate-100 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
+                  className="px-3 py-1.5 rounded-lg bg-white border border-slate-300 text-[#226AB3] font-semibold hover:bg-slate-100 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
                 >
                   Previous
                 </button>
-                <span className="font-bold text-[#102b4c] px-2 font-mono">
+                <span className="font-bold text-[#226AB3] px-2 font-mono">
                   Page {safePage} / {totalPages}
                 </span>
                 <button
                   type="button"
                   onClick={() => setCurrentPage((p) => Math.min(totalPages, p + 1))}
                   disabled={safePage >= totalPages}
-                  className="px-3 py-1.5 rounded-lg bg-white border border-slate-300 text-[#102b4c] font-semibold hover:bg-slate-100 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
+                  className="px-3 py-1.5 rounded-lg bg-white border border-slate-300 text-[#226AB3] font-semibold hover:bg-slate-100 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
                 >
                   Next
                 </button>
@@ -777,12 +777,12 @@ export default function HomePage() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
         {/* Section Title */}
         <div className="text-center mb-8">
-          <div className="text-[11px] font-bold tracking-[3px] uppercase text-[#102b4c] mb-1.5">
+          <div className="text-[11px] font-bold tracking-[3px] uppercase text-[#226AB3] mb-1.5">
             OUR PRODUCT RANGE
           </div>
           <div className="flex items-center justify-center gap-3 sm:gap-4">
             <span className="h-[2px] w-12 sm:w-16 bg-[#f36b21]" />
-            <h2 className="text-2xl sm:text-3xl font-black text-[#102b4c] tracking-tight">
+            <h2 className="text-2xl sm:text-3xl font-black text-[#226AB3] tracking-tight">
               Automotive Spare Parts Categories
             </h2>
             <span className="h-[2px] w-12 sm:w-16 bg-[#f36b21]" />
@@ -808,7 +808,7 @@ export default function HomePage() {
               <span className="w-8 h-8 rounded-full bg-white border border-[#f3d8c6] text-[#f36b21] -mt-7 shadow-md flex items-center justify-center text-sm font-bold z-10">
                 🛵
               </span>
-              <h3 className="text-xs sm:text-sm font-black text-[#102b4c] mt-2 mb-1 group-hover:text-[#f36b21] transition-colors leading-tight">
+              <h3 className="text-xs sm:text-sm font-black text-[#226AB3] mt-2 mb-1 group-hover:text-[#f36b21] transition-colors leading-tight">
                 Scooters &amp; Scooty
               </h3>
               <p className="text-[10px] sm:text-[11px] text-[#627188] leading-tight">
@@ -833,7 +833,7 @@ export default function HomePage() {
               <span className="w-8 h-8 rounded-full bg-white border border-[#f3d8c6] text-[#f36b21] -mt-7 shadow-md flex items-center justify-center text-sm font-bold z-10">
                 🏍
               </span>
-              <h3 className="text-xs sm:text-sm font-black text-[#102b4c] mt-2 mb-1 group-hover:text-[#f36b21] transition-colors leading-tight">
+              <h3 className="text-xs sm:text-sm font-black text-[#226AB3] mt-2 mb-1 group-hover:text-[#f36b21] transition-colors leading-tight">
                 Motorcycles &amp; Bikes
               </h3>
               <p className="text-[10px] sm:text-[11px] text-[#627188] leading-tight">
@@ -858,7 +858,7 @@ export default function HomePage() {
               <span className="w-8 h-8 rounded-full bg-white border border-[#f3d8c6] text-[#f36b21] -mt-7 shadow-md flex items-center justify-center text-sm font-bold z-10">
                 🛺
               </span>
-              <h3 className="text-xs sm:text-sm font-black text-[#102b4c] mt-2 mb-1 group-hover:text-[#f36b21] transition-colors leading-tight">
+              <h3 className="text-xs sm:text-sm font-black text-[#226AB3] mt-2 mb-1 group-hover:text-[#f36b21] transition-colors leading-tight">
                 3-Wheeler / Tuk-Tuk
               </h3>
               <p className="text-[10px] sm:text-[11px] text-[#627188] leading-tight">
@@ -883,7 +883,7 @@ export default function HomePage() {
               <span className="w-8 h-8 rounded-full bg-white border border-[#f3d8c6] text-[#f36b21] -mt-7 shadow-md flex items-center justify-center text-sm font-bold z-10">
                 ⚙
               </span>
-              <h3 className="text-xs sm:text-sm font-black text-[#102b4c] mt-2 mb-1 group-hover:text-[#f36b21] transition-colors leading-tight">
+              <h3 className="text-xs sm:text-sm font-black text-[#226AB3] mt-2 mb-1 group-hover:text-[#f36b21] transition-colors leading-tight">
                 Engine Components
               </h3>
               <p className="text-[10px] sm:text-[11px] text-[#627188] leading-tight">
@@ -908,7 +908,7 @@ export default function HomePage() {
               <span className="w-8 h-8 rounded-full bg-white border border-[#f3d8c6] text-[#f36b21] -mt-7 shadow-md flex items-center justify-center text-sm font-bold z-10">
                 🛑
               </span>
-              <h3 className="text-xs sm:text-sm font-black text-[#102b4c] mt-2 mb-1 group-hover:text-[#f36b21] transition-colors leading-tight">
+              <h3 className="text-xs sm:text-sm font-black text-[#226AB3] mt-2 mb-1 group-hover:text-[#f36b21] transition-colors leading-tight">
                 Brake &amp; Transmission
               </h3>
               <p className="text-[10px] sm:text-[11px] text-[#627188] leading-tight">
@@ -933,7 +933,7 @@ export default function HomePage() {
               <span className="w-8 h-8 rounded-full bg-white border border-[#f3d8c6] text-[#f36b21] -mt-7 shadow-md flex items-center justify-center text-sm font-bold z-10">
                 🔧
               </span>
-              <h3 className="text-xs sm:text-sm font-black text-[#102b4c] mt-2 mb-1 group-hover:text-[#f36b21] transition-colors leading-tight">
+              <h3 className="text-xs sm:text-sm font-black text-[#226AB3] mt-2 mb-1 group-hover:text-[#f36b21] transition-colors leading-tight">
                 Suspension &amp; Electrical
               </h3>
               <p className="text-[10px] sm:text-[11px] text-[#627188] leading-tight">
@@ -953,12 +953,12 @@ export default function HomePage() {
 
           {/* Section Title */}
           <div className="text-center mb-8">
-            <div className="text-[11px] font-bold tracking-[3px] uppercase text-[#102b4c] mb-1.5">
+            <div className="text-[11px] font-bold tracking-[3px] uppercase text-[#226AB3] mb-1.5">
               BRANDS &amp; MANUFACTURERS
             </div>
             <div className="flex items-center justify-center gap-3 sm:gap-4">
               <span className="h-[2px] w-12 sm:w-16 bg-[#f36b21]" />
-              <h2 className="text-2xl sm:text-3xl font-black text-[#102b4c] tracking-tight">
+              <h2 className="text-2xl sm:text-3xl font-black text-[#226AB3] tracking-tight">
                 We Supply Leading Automotive Brands
               </h2>
               <span className="h-[2px] w-12 sm:w-16 bg-[#f36b21]" />
@@ -1067,42 +1067,42 @@ export default function HomePage() {
       {/* =========================================================================
           6. GLOBAL TRADE & SUPPLY ("FROM SOURCE TO GLOBAL MARKETS")
       ========================================================================= */}
-      <section className="bg-[#102b4c] text-white overflow-hidden">
+      <section className="bg-[#226AB3] text-white overflow-hidden">
         <div className="grid grid-cols-1 lg:grid-cols-12 min-h-[290px]">
           {/* Left: Port cargo terminal photo */}
-          <div className="lg:col-span-5 min-h-[240px] lg:min-h-[300px] relative overflow-hidden bg-navy-950">
+          <div className="lg:col-span-5 min-h-[240px] lg:min-h-[300px] relative overflow-hidden bg-[#19528D]">
             <img
               src="/images/global-export-port-logistics.jpeg"
               alt="International cargo port and logistics"
               className="w-full h-full object-cover object-center"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#102b4c]/80 via-transparent to-transparent lg:hidden" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#226AB3]/85 via-transparent to-transparent lg:hidden" />
           </div>
 
-          {/* Right: Navy Content Box */}
-          <div className="lg:col-span-7 p-6 sm:p-10 lg:p-12 flex flex-col justify-center bg-gradient-to-br from-[#102b4c] to-[#09213b]">
-            <div className="text-[11px] font-bold tracking-[3px] uppercase text-[#d8e6f4] mb-2">
+          {/* Right: Royal Blue Content Box */}
+          <div className="lg:col-span-7 p-6 sm:p-10 lg:p-12 flex flex-col justify-center bg-gradient-to-br from-[#226AB3] to-[#19528D]">
+            <div className="text-[11px] font-bold tracking-[3px] uppercase text-[#d8eafd] mb-2">
               GLOBAL TRADE &amp; SUPPLY
             </div>
             <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight mb-3">
               From Source to Global Markets
             </h2>
-            <p className="text-xs sm:text-sm text-[#dce7f3] leading-relaxed max-w-xl mb-6">
+            <p className="text-xs sm:text-sm text-[#e6f1fc] leading-relaxed max-w-xl mb-6">
               We connect quality automotive parts manufacturers with international buyers through reliable import-export, sourcing and distribution solutions.
             </p>
             <div className="flex flex-wrap items-center gap-4 sm:gap-6 text-xs sm:text-sm font-bold text-white">
               <span className="inline-flex items-center gap-1.5">
-                <span className="text-[#f36b21]">🌐</span>
+                <span className="text-[#ff853d]">🌐</span>
                 <span>Global Sourcing</span>
               </span>
-              <span className="hidden sm:inline text-slate-500">|</span>
+              <span className="hidden sm:inline text-white/35">|</span>
               <span className="inline-flex items-center gap-1.5">
-                <span className="text-[#f36b21]">📦</span>
+                <span className="text-[#ff853d]">📦</span>
                 <span>Bulk Supply</span>
               </span>
-              <span className="hidden sm:inline text-slate-500">|</span>
+              <span className="hidden sm:inline text-white/35">|</span>
               <span className="inline-flex items-center gap-1.5">
-                <span className="text-[#f36b21]">🚢</span>
+                <span className="text-[#ff853d]">🚢</span>
                 <span>Export &amp; Distribution</span>
               </span>
             </div>
@@ -1115,7 +1115,7 @@ export default function HomePage() {
       ========================================================================= */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
         <div className="text-center mb-8">
-          <div className="text-xs font-black tracking-[3px] uppercase text-[#102b4c]">
+          <div className="text-xs font-black tracking-[3px] uppercase text-[#226AB3]">
             WHY CHOOSE HASTINA MOTOR PARTS?
           </div>
         </div>
@@ -1125,7 +1125,7 @@ export default function HomePage() {
           {/* Item 1 */}
           <div className="bg-[#f4f7fb] rounded-2xl p-4 sm:p-5 text-center flex flex-col items-center justify-center border border-slate-100 hover:shadow-md transition-shadow">
             <span className="text-3xl text-[#f36b21] mb-2 font-bold">♧</span>
-            <strong className="text-xs sm:text-sm font-bold text-[#102b4c] leading-tight">
+            <strong className="text-xs sm:text-sm font-bold text-[#226AB3] leading-tight">
               Quality Assured Parts
             </strong>
           </div>
@@ -1133,7 +1133,7 @@ export default function HomePage() {
           {/* Item 2 */}
           <div className="bg-white rounded-2xl p-4 sm:p-5 text-center flex flex-col items-center justify-center border border-slate-200/80 hover:shadow-md transition-shadow">
             <span className="text-3xl text-[#f36b21] mb-2 font-bold">▣</span>
-            <strong className="text-xs sm:text-sm font-bold text-[#102b4c] leading-tight">
+            <strong className="text-xs sm:text-sm font-bold text-[#226AB3] leading-tight">
               Wide Product Range
             </strong>
           </div>
@@ -1141,7 +1141,7 @@ export default function HomePage() {
           {/* Item 3 */}
           <div className="bg-[#f4f7fb] rounded-2xl p-4 sm:p-5 text-center flex flex-col items-center justify-center border border-slate-100 hover:shadow-md transition-shadow">
             <span className="text-3xl text-[#f36b21] mb-2 font-bold">🤝</span>
-            <strong className="text-xs sm:text-sm font-bold text-[#102b4c] leading-tight">
+            <strong className="text-xs sm:text-sm font-bold text-[#226AB3] leading-tight">
               Trusted Trade Partner
             </strong>
           </div>
@@ -1149,7 +1149,7 @@ export default function HomePage() {
           {/* Item 4 */}
           <div className="bg-white rounded-2xl p-4 sm:p-5 text-center flex flex-col items-center justify-center border border-slate-200/80 hover:shadow-md transition-shadow">
             <span className="text-3xl text-[#f36b21] mb-2 font-bold">◎</span>
-            <strong className="text-xs sm:text-sm font-bold text-[#102b4c] leading-tight">
+            <strong className="text-xs sm:text-sm font-bold text-[#226AB3] leading-tight">
               Global Supply Network
             </strong>
           </div>
@@ -1157,7 +1157,7 @@ export default function HomePage() {
           {/* Item 5 */}
           <div className="bg-[#f4f7fb] rounded-2xl p-4 sm:p-5 text-center flex flex-col items-center justify-center border border-slate-100 hover:shadow-md transition-shadow">
             <span className="text-3xl text-[#f36b21] mb-2 font-bold">🚚</span>
-            <strong className="text-xs sm:text-sm font-bold text-[#102b4c] leading-tight">
+            <strong className="text-xs sm:text-sm font-bold text-[#226AB3] leading-tight">
               Reliable Logistics
             </strong>
           </div>
@@ -1165,7 +1165,7 @@ export default function HomePage() {
           {/* Item 6 */}
           <div className="bg-white rounded-2xl p-4 sm:p-5 text-center flex flex-col items-center justify-center border border-slate-200/80 hover:shadow-md transition-shadow">
             <span className="text-3xl text-[#f36b21] mb-2 font-bold">☏</span>
-            <strong className="text-xs sm:text-sm font-bold text-[#102b4c] leading-tight">
+            <strong className="text-xs sm:text-sm font-bold text-[#226AB3] leading-tight">
               Responsive Support
             </strong>
           </div>
@@ -1196,7 +1196,7 @@ export default function HomePage() {
             <button
               type="button"
               onClick={() => setIsQuoteModalOpen(true)}
-              className="inline-flex items-center gap-2 bg-white hover:bg-[#102b4c] text-[#102b4c] hover:text-white font-black text-xs sm:text-sm px-6 py-3.5 rounded-xl shadow-lg transition-all cursor-pointer whitespace-nowrap"
+              className="inline-flex items-center gap-2 bg-white hover:bg-[#226AB3] text-[#226AB3] hover:text-white font-black text-xs sm:text-sm px-6 py-3.5 rounded-xl shadow-lg transition-all cursor-pointer whitespace-nowrap"
             >
               <ClipboardList className="w-4 h-4 text-[#f36b21]" />
               <span>Request a Quote →</span>
@@ -1210,7 +1210,7 @@ export default function HomePage() {
       ========================================================================= */}
       {isQuoteModalOpen && (
         <div
-          className="fixed inset-0 z-50 bg-[#041120]/75 backdrop-blur-xs flex items-center justify-center p-4 animate-in fade-in duration-200"
+          className="fixed inset-0 z-50 bg-[#103459]/75 backdrop-blur-xs flex items-center justify-center p-4 animate-in fade-in duration-200"
           onClick={() => setIsQuoteModalOpen(false)}
         >
           <div
@@ -1219,13 +1219,13 @@ export default function HomePage() {
           >
             <div className="flex items-center justify-between pb-4 border-b border-slate-200 mb-5">
               <div>
-                <h2 className="text-xl sm:text-2xl font-black text-[#102b4c]">Request a Quotation</h2>
+                <h2 className="text-xl sm:text-2xl font-black text-[#226AB3]">Request a Quotation</h2>
                 <p className="text-xs text-slate-500 mt-0.5">Submit your automotive spare parts requirement</p>
               </div>
               <button
                 type="button"
                 onClick={() => setIsQuoteModalOpen(false)}
-                className="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-[#102b4c] flex items-center justify-center cursor-pointer font-bold"
+                className="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-[#226AB3] flex items-center justify-center cursor-pointer font-bold"
               >
                 ✕
               </button>
@@ -1343,7 +1343,7 @@ export default function HomePage() {
       ========================================================================= */}
       {isRfqDrawerOpen && (
         <div
-          className="fixed inset-0 z-50 bg-[#041120]/70 backdrop-blur-xs flex justify-end animate-in fade-in duration-200"
+          className="fixed inset-0 z-50 bg-[#103459]/70 backdrop-blur-xs flex justify-end animate-in fade-in duration-200"
           onClick={() => setIsRfqDrawerOpen(false)}
         >
           <div
@@ -1351,7 +1351,7 @@ export default function HomePage() {
             onClick={(e) => e.stopPropagation()}
           >
             {/* Header */}
-            <div className="bg-[#102b4c] text-white px-5 py-4 flex items-center justify-between border-b border-[#183c63]">
+            <div className="bg-[#226AB3] text-white px-5 py-4 flex items-center justify-between border-b border-[#19528D]">
               <div className="flex items-center gap-2.5">
                 <ClipboardList className="w-5 h-5 text-[#f36b21]" />
                 <div>
@@ -1373,7 +1373,7 @@ export default function HomePage() {
               {items.length === 0 ? (
                 <div className="text-center py-12 px-4">
                   <span className="text-4xl block mb-2 opacity-50">🛒</span>
-                  <div className="text-sm font-bold text-[#102b4c]">Your RFQ Basket is empty</div>
+                  <div className="text-sm font-bold text-[#226AB3]">Your RFQ Basket is empty</div>
                   <p className="text-xs text-slate-500 mt-1 max-w-xs mx-auto">
                     Search parts by part number or browse categories, then click &quot;+ Add RFQ&quot; to build your quotation list.
                   </p>
@@ -1383,7 +1383,7 @@ export default function HomePage() {
                   <div key={it.partNumber} className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
                     <div className="flex items-start justify-between gap-2">
                       <div>
-                        <code className="font-mono text-xs font-bold text-[#102b4c] bg-white px-2 py-0.5 rounded border border-slate-200">
+                        <code className="font-mono text-xs font-bold text-[#226AB3] bg-white px-2 py-0.5 rounded border border-slate-200">
                           {it.partNumber}
                         </code>
                         <div className="text-xs font-bold text-slate-800 mt-1">{it.name}</div>
@@ -1407,7 +1407,7 @@ export default function HomePage() {
                         >
                           -
                         </button>
-                        <span className="font-bold text-[#102b4c] font-mono px-1">{it.quantity}</span>
+                        <span className="font-bold text-[#226AB3] font-mono px-1">{it.quantity}</span>
                         <button
                           type="button"
                           onClick={() => updateQuantity(it.partNumber, it.quantity + 1)}
@@ -1420,7 +1420,7 @@ export default function HomePage() {
                       <button
                         type="button"
                         onClick={() => copyText(it.partNumber, `Copied ${it.partNumber}`)}
-                        className="text-[11px] text-slate-500 hover:text-[#102b4c] font-medium flex items-center gap-1 cursor-pointer"
+                        className="text-[11px] text-slate-500 hover:text-[#226AB3] font-medium flex items-center gap-1 cursor-pointer"
                       >
                         <Copy className="w-3 h-3 text-[#f36b21]" />
                         <span>Copy Code</span>
@@ -1437,7 +1437,7 @@ export default function HomePage() {
                 <button
                   type="button"
                   onClick={() => copyText(formatRfqText(), 'Copied RFQ Basket')}
-                  className="inline-flex items-center justify-center gap-1.5 text-xs font-bold bg-white hover:bg-slate-100 text-[#102b4c] border border-slate-300 py-2.5 rounded-xl cursor-pointer"
+                  className="inline-flex items-center justify-center gap-1.5 text-xs font-bold bg-white hover:bg-slate-100 text-[#226AB3] border border-slate-300 py-2.5 rounded-xl cursor-pointer"
                 >
                   <Copy className="w-3.5 h-3.5 text-[#f36b21]" />
                   <span>Copy List</span>
@@ -1445,7 +1445,7 @@ export default function HomePage() {
                 <button
                   type="button"
                   onClick={handleDownloadRfqCsv}
-                  className="inline-flex items-center justify-center gap-1.5 text-xs font-bold bg-white hover:bg-slate-100 text-[#102b4c] border border-slate-300 py-2.5 rounded-xl cursor-pointer"
+                  className="inline-flex items-center justify-center gap-1.5 text-xs font-bold bg-white hover:bg-slate-100 text-[#226AB3] border border-slate-300 py-2.5 rounded-xl cursor-pointer"
                 >
                   <FileSpreadsheet className="w-3.5 h-3.5 text-[#f36b21]" />
                   <span>Download CSV</span>
@@ -1485,7 +1485,7 @@ export default function HomePage() {
       ========================================================================= */}
       {selectedDiagramPart && (
         <div
-          className="fixed inset-0 z-50 bg-[#041120]/80 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6 animate-in fade-in duration-200"
+          className="fixed inset-0 z-50 bg-[#103459]/80 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6 animate-in fade-in duration-200"
           onClick={() => setSelectedDiagramPart(null)}
         >
           <div
@@ -1493,7 +1493,7 @@ export default function HomePage() {
             onClick={(e) => e.stopPropagation()}
           >
             {/* Modal Header */}
-            <div className="bg-[#102b4c] text-white px-5 py-4 flex items-center justify-between border-b border-[#183c63]">
+            <div className="bg-[#226AB3] text-white px-5 py-4 flex items-center justify-between border-b border-[#19528D]">
               <div className="flex items-center gap-2.5 flex-wrap">
                 <span className="px-2.5 py-0.5 rounded-md bg-[#f36b21] text-white text-xs font-bold">
                   {selectedDiagramPart.fig}
@@ -1569,7 +1569,7 @@ export default function HomePage() {
             <div className="bg-slate-50 px-6 py-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-4">
               <div>
                 <div className="flex items-center gap-2 mb-1">
-                  <span className="font-mono text-sm sm:text-base font-extrabold text-[#102b4c] bg-white px-2.5 py-0.5 rounded border border-slate-300">
+                  <span className="font-mono text-sm sm:text-base font-extrabold text-[#226AB3] bg-white px-2.5 py-0.5 rounded border border-slate-300">
                     {selectedDiagramPart.partNo}
                   </span>
                   <button
