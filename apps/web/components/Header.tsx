@@ -302,7 +302,7 @@ export default function Header({ onOpenDrawer }: HeaderProps) {
                 </Link>
 
                 {activeDropdown === 'about' && (
-                  <div className="absolute top-full left-0 w-60 bg-white rounded-2xl shadow-xl border border-slate-200 p-3 space-y-1 animate-fade-in z-50 text-xs">
+                  <div className="absolute top-full left-0 w-64 bg-white rounded-2xl shadow-xl border border-slate-200 p-3 space-y-1 animate-fade-in z-50 text-xs">
                     <Link href="/about#overview" className="block p-2 rounded-xl hover:bg-slate-100 font-bold text-navy-900">
                       About Us
                     </Link>
@@ -314,6 +314,9 @@ export default function Header({ onOpenDrawer }: HeaderProps) {
                     </Link>
                     <Link href="/about#why-choose-us" className="block p-2 rounded-xl hover:bg-slate-100 text-slate-700">
                       Why Choose Us
+                    </Link>
+                    <Link href="/terms" className="block p-2 rounded-xl hover:bg-slate-100 font-semibold text-brand-orange border-t border-slate-100 mt-1 pt-2">
+                      Export Policy &amp; Terms of Trade
                     </Link>
                   </div>
                 )}
@@ -431,6 +434,14 @@ export default function Header({ onOpenDrawer }: HeaderProps) {
               className="block px-3 py-2 rounded-lg font-bold text-navy-900 hover:bg-navy-50"
             >
               ABOUT US
+            </Link>
+
+            <Link
+              href="/terms"
+              onClick={() => setIsMobileMenuOpen(false)}
+              className="block px-3 py-2 rounded-lg font-bold text-navy-900 hover:bg-navy-50"
+            >
+              EXPORT POLICY &amp; TERMS
             </Link>
 
             <Link

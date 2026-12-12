@@ -125,6 +125,11 @@ export default function Footer() {
                   Why Choose Us
                 </Link>
               </li>
+              <li>
+                <Link href="/terms" className="hover:text-[#f36b21] transition-colors">
+                  Export Policy &amp; Terms
+                </Link>
+              </li>
             </ul>
           </div>
 
